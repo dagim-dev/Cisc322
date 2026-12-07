@@ -12,7 +12,7 @@ Instead of a plain list of files, the site is a scroll-driven 3D journey called 
 | --- | --- | --- |
 | A1 | **Conceptual Architecture**: WezTerm's major subsystems, how they work together, and the architectural styles behind them | Report, slides, and video live |
 | A2 | **Concrete Architecture**: the architecture recovered from WezTerm's source code | Report, slides, and video live |
-| A3 | **Architectural Enhancement**: a proposed enhancement and its effect on the architecture | Coming soon |
+| A3 | **Architectural Enhancement**: built-in session save and restore for WezTerm, two alternatives compared with SAAM, and the winner's effect on the architecture | Report, slides, and video live |
 
 ## Team
 
