@@ -54,13 +54,14 @@ export const assignments = [
     id: "assignment-3",
     badge: "A3",
     title: "Architectural Enhancement",
-    summary: "A proposed enhancement to WezTerm and its effect on the architecture. Files go live here once the deliverable is submitted.",
+    summary:
+      "A proposal to add built-in session save and restore to WezTerm: two ways to build it (a GUI-side snapshot and Mux-side persistence), a SAAM analysis across five stakeholder groups, and what the winner, Alternative B, changes in our A2 architecture, traced through save and restore use cases.",
     tint: "#a98bff",
-    report: null,
-    slides: null,
-    video: null,
-    teaser: null,
-    poster: null,
+    report: "assets/a3-report.pdf",
+    slides: { href: "assets/a3-slides.pdf", label: "Slides (PDF)" },
+    video: "assets/a3-video.mp4",
+    teaser: "assets/a3-teaser.mp4",
+    poster: "assets/a3-poster.jpg",
   },
 ];
 
